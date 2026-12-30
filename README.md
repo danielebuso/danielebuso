@@ -1,0 +1,19 @@
+![An electrical panel wired to a laptop through a Git branch](branch.svg)
+
+## Ciao, I’m Daniele.
+
+I’m an electrician and a software developer. Sometimes the two things overlap.
+
+### Products
+
+- **[MailFrom.dev](https://mailfrom.dev/)** catches test emails before they reach real inboxes.
+- **[Exibite](https://exibite.com/)** turns your Unsplash photos into a portfolio that stays in sync.
+
+### Open source
+
+- **[Crono Thermostat](https://github.com/danielebuso/ha-crono-thermostat)** schedules heating room by room in Home Assistant. Its [Kiosk Satellite card](https://github.com/danielebuso/kiosk-satellite-crono-thermostat) puts the controls on the wall.
+- **[Laravel Countries](https://github.com/danielebuso/laravel-countries)** lets you query country names in multiple languages with Eloquent.
+
+---
+
+*I spend my time pulling cables, pushing commits and making light switches unnecessarily complicated.*

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="218" viewBox="0 0 1040 218" fill="none" role="img" aria-label="An electrical panel wired to a laptop through a Git branch">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse" x="10" y="9"><circle cx="10" cy="10" r="1.25" fill="#314153"/></pattern>
+    <g id="breaker" stroke="#101c29" stroke-width="3">
+      <rect width="44" height="124" rx="5" fill="#d9e3ef"/>
+      <path d="M3 21h38v82H3z" fill="#a5b8ce" stroke="none"/>
+      <path d="M4 23h36v74H4z" fill="#eaf3fa" stroke="none"/>
+      <path d="M5 25h34v6H5z" fill="#478cec" stroke="none"/>
+      <circle cx="22" cy="12" r="5" fill="#889fb7" stroke-width="1.5"/>
+      <circle cx="22" cy="113" r="5" fill="#889fb7" stroke-width="1.5"/>
+      <path d="m19 15 6-6m-6 101 6 6" stroke-width="1.5"/>
+      <path d="M9 39h13m-13 6h7" stroke-width="2.5"/>
+      <rect x="11" y="54" width="22" height="29" rx="3" fill="#536579"/>
+      <rect x="6" y="52" width="32" height="17" rx="3" fill="#142334"/>
+      <path d="M9 55h26" stroke="#62778d" stroke-width="4"/>
+      <path d="M16 91h12" stroke="#d95338" stroke-width="5"/>
+    </g>
+    <g id="node" stroke="currentColor"><circle r="11" stroke-width="5" fill="#111c29"/></g>
+    <path id="cross" d="M-5 0H5M0 -5V5" stroke="#61798c" stroke-width="2"/>
+  </defs>
+  <rect width="1040" height="218" rx="14" fill="#101b29"/>
+  <rect width="1040" height="218" rx="14" fill="url(#grid)"/>
+  <use href="#cross" x="40" y="29"/><use href="#cross" x="1000" y="29"/>
+  <use href="#cross" x="40" y="189"/><use href="#cross" x="1000" y="189"/>
+  <g stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-3 72h70q16 0 16 16v5q0 16 16 16h31" stroke="#ff9a54"/>
+    <path d="M-3 130h38q16 0 16 16v4q0 16 16 16h64" stroke="#5ddac2"/>
+    <path d="M267 109h511" stroke="#ff9a54"/>
+    <path d="M397 109c43 0 32-52 76-52h86c45 0 37 52 83 52" stroke="#5ddac2"/>
+    <path d="M487 109c46 0 32 52 77 52h85c46 0 32-52 80-52" stroke="#85aefb"/>
+    <path d="M927 119h42q16 0 16-16V92q0-16 16-16h43" stroke="#ff9a54"/>
+  </g>
+  <g color="#ff9a54">
+    <use href="#node" x="328" y="109"/><use href="#node" x="397" y="109"/><use href="#node" x="487" y="109"/><use href="#node" x="566" y="109"/><use href="#node" x="642" y="109"/><use href="#node" x="722" y="109"/>
+  </g>
+  <g color="#5ddac2"><use href="#node" x="477" y="57"/><use href="#node" x="555" y="57"/></g>
+  <g color="#85aefb"><use href="#node" x="570" y="161"/><use href="#node" x="641" y="161"/></g>
+  <rect x="108" y="33" width="168" height="152" rx="11" fill="#23374d" stroke="#7991ab" stroke-width="3"/>
+  <rect x="98" y="87" width="188" height="44" rx="2" fill="#6d849e" stroke="#0f1825" stroke-width="3"/>
+  <path d="M100 96h184m-184 26h184" stroke="#adbed0" stroke-width="4"/>
+  <use href="#breaker" x="126" y="47"/><use href="#breaker" x="170" y="47"/><use href="#breaker" x="214" y="47"/>
+  <g stroke-linejoin="round">
+    <rect x="769" y="45" width="168" height="122" rx="9" stroke="#ccdae9" stroke-width="5" fill="#26394d"/>
+    <rect x="779" y="57" width="148" height="97" rx="2" fill="#0b1420"/>
+    <circle cx="853" cy="51" r="2" fill="#7f99ac"/>
+    <path d="M750 165h206q0 12-14 12H764q-14 0-14-12Z" fill="#889db5" stroke="#ccdae9" stroke-width="4"/>
+    <path d="M832 166h42" stroke="#526982" stroke-width="5"/>
+    <g stroke-width="7" stroke-linecap="round">
+      <path d="m826 88-19 17 19 17m54-34 19 17-19 17" stroke="#5ddac2"/>
+      <path d="m862 80-18 50" stroke="#ff9a54"/>
+    </g>
+  </g>
+</svg>
