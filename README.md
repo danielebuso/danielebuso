@@ -4,6 +4,8 @@
 
 I’m an electrician and a software developer. Sometimes the two things overlap.
 
+I also [take photos](https://unsplash.com/@danielebuso). Somehow, that turned into [a software project](https://exibite.com/) too.
+
 ### Products
 
 - **[MailFrom.dev](https://mailfrom.dev/)** catches test emails before they reach real inboxes.
