@@ -13,8 +13,10 @@ I also [take photos](https://unsplash.com/@danielebuso). Somehow, that turned in
 
 ### Open source
 
-- **[Crono Thermostat](https://github.com/danielebuso/ha-crono-thermostat)** schedules heating room by room in Home Assistant. Its [Kiosk Satellite card](https://github.com/danielebuso/kiosk-satellite-crono-thermostat) puts the controls on the wall.
 - **[Laravel Countries](https://github.com/danielebuso/laravel-countries)** lets you query country names in multiple languages with Eloquent.
+- **[Crono Thermostat](https://github.com/danielebuso/ha-crono-thermostat)** schedules heating room by room in Home Assistant. Its [Kiosk Satellite card](https://github.com/danielebuso/kiosk-satellite-crono-thermostat) puts the controls on the wall.
+- **[Protect Alarm](https://github.com/danielebuso/ha-protect-alarm)** shows which doors and windows are open before you arm UniFi Protect. You can also arm and disarm it from [Kiosk Satellite](https://github.com/danielebuso/kiosk-satellite-protect-alarm).
+- **[Smart Lights](https://github.com/danielebuso/ha-smart-lights)** lets you turn smart bulbs off at the wall and back on from the app.
 
 ---
 
